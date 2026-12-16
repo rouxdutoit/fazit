@@ -789,9 +789,7 @@ def check_home(page: Page, demo: Page, lang: str) -> list[str]:
     for section in ("hero", "status"):
         buttons = re.findall(r'<a class="btn [^"]+" href="([^"]+)"', sections[section])
         if buttons != [sample]:
-            errors.append(
-                f"Home section {section} must only link to the archived sample report."
-            )
+            errors.append(f"Home section {section} must only link to the archived sample report.")
     headings = re.findall(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", main, re.S)
     if any(re.sub(r"<[^>]+>", "", heading).rstrip().endswith(".") for heading in headings):
         errors.append("Home headings should omit the final full stop.")
@@ -1097,7 +1095,7 @@ def check_pages(pages: dict[Path, Page]) -> tuple[list[str], dict[str, dict[str,
                     r'<a class="btn[^"]*" href="(?:/(?:de/)?start/|#contact)"', page.source
                 ):
                     page.errors.append("Found active onboarding on a discontinued site.")
-                if re.search(r'<button[^>]*\bdata-copy\b(?![^>]*\bdisabled\b)[^>]*>', page.source):
+                if re.search(r"<button[^>]*\bdata-copy\b(?![^>]*\bdisabled\b)[^>]*>", page.source):
                     page.errors.append("Found an active copy command on a discontinued site.")
             if not demo and page.switches != [switch, switch]:
                 page.errors.append("Both language links must point to the corresponding page.")
