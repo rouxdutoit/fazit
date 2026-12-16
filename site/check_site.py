@@ -220,7 +220,7 @@ class Page(HTMLParser):
             self.nav_controls.append("toggle")
         elif tag == "nav" and values.get("id") == "site-nav":
             self.nav_controls.append("links")
-        elif tag == "a" and "bar-cta" in classes:
+        elif tag == "span" and "bar-cta" in classes and values.get("aria-disabled") == "true":
             self.nav_controls.append("action")
         if tag == "table" and "coverage" in classes:
             self._coverage_table = True
@@ -773,7 +773,7 @@ def check_home(page: Page, demo: Page, lang: str) -> list[str]:
         "example": [f"{sample}#readiness-title"],
         "costs": [f"{sample}#costs-title"],
         "privacy": [f"{prefix}/security/"],
-        "how": [f"{prefix}/start/"],
+        "how": [],
         "status": [],
     }
     main = page.source.partition("<main")[2].partition("</main>")[0]
@@ -788,9 +788,9 @@ def check_home(page: Page, demo: Page, lang: str) -> list[str]:
             errors.append(f"Home section {section} has incorrect standalone links.")
     for section in ("hero", "status"):
         buttons = re.findall(r'<a class="btn [^"]+" href="([^"]+)"', sections[section])
-        if buttons != [f"{prefix}/start/", sample]:
+        if buttons != [sample]:
             errors.append(
-                f"Home section {section} must link to Start and the sample report in order."
+                f"Home section {section} must only link to the archived sample report."
             )
     headings = re.findall(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", main, re.S)
     if any(re.sub(r"<[^>]+>", "", heading).rstrip().endswith(".") for heading in headings):
@@ -1090,6 +1090,13 @@ def check_pages(pages: dict[Path, Page]) -> tuple[list[str], dict[str, dict[str,
             page.check_metadata(route, pair, lang)
             page.check_structured_data(en)
             switch = (pair[other], other, other)
+            if not demo:
+                if 'class="sunset-notice"' not in page.source:
+                    page.errors.append("Expected a visible project closure notice.")
+                if re.search(r'<a class="btn[^"]*" href="(?:/(?:de/)?start/|#contact)"', page.source):
+                    page.errors.append("Found active onboarding on a discontinued site.")
+                if re.search(r'<button[^>]*\bdata-copy\b(?![^>]*\bdisabled\b)[^>]*>', page.source):
+                    page.errors.append("Found an active copy command on a discontinued site.")
             if not demo and page.switches != [switch, switch]:
                 page.errors.append("Both language links must point to the corresponding page.")
             if en == "/coverage/":

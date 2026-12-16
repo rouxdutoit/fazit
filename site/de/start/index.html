@@ -30,7 +30,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/site.js?v=20261123"></script>
-  <link rel="stylesheet" href="/style.css?v=20261123-2">
+  <link rel="stylesheet" href="/style.css?v=20261216-sunset">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -73,13 +73,14 @@
           <a class="symbol-label" href="/demo/de/"><span class="symbol-text">Beispielbericht</span></a>
           <a class="symbol-label" href="https://github.com/rouxdutoit/fazit"><span class="symbol-text">Quellcode</span></a>
           <a class="language symbol-label" href="/start/" lang="en" hreflang="en"><span class="symbol mask icon-translate" aria-hidden="true"></span><span class="symbol-text">English</span></a>
-          <a class="btn btn-solid bar-cta symbol-label" href="/de/start/"><span class="symbol-text">Jetzt starten</span></a>
+          <span class="btn btn-solid bar-cta symbol-label" aria-disabled="true" data-sunset-action><span class="symbol-text">Jetzt starten</span></span>
         </div>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
+    <p class="sunset-notice"><strong>Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.</strong></p>
     <div class="page-intro">
       <h1>Mit Fazit starten</h1>
       <p>Führen Sie das Beispiel auf Ihrem eigenen Rechner aus. Sie brauchen kein Microsoft-Konto, und nach der Einrichtung läuft es ohne Netzwerkverbindung.</p>
@@ -87,7 +88,7 @@
         <p class="command-label" aria-hidden="true">Im Terminal ausführen</p>
         <div class="command-line">
           <code><span class="symbol-label symbol-wrap"><span class="command-prompt symbol-text" aria-hidden="true"></span><span class="symbol-text">git clone https://github.com/<wbr>rouxdutoit/fazit</span></span><span class="symbol-label symbol-wrap"><span class="command-prompt symbol-text" aria-hidden="true"></span><span class="symbol-text">cd fazit</span></span><span class="symbol-label symbol-wrap"><span class="command-prompt symbol-text" aria-hidden="true"></span><span class="symbol-text">uv run fazit demo --lang de</span></span></code>
-          <button class="btn copy symbol-label" type="button" aria-label="Befehl kopieren" title="Kopieren" data-copy data-copied="Kopiert" data-manual="Kopieren Sie den markierten Befehl." hidden><span class="btn-icon mask symbol icon-content-copy" aria-hidden="true"></span></button>
+          <button class="btn copy symbol-label" type="button" aria-label="Befehl kopieren" title="Kopieren" data-copy data-copied="Kopiert" data-manual="Kopieren Sie den markierten Befehl." hidden disabled><span class="btn-icon mask symbol icon-content-copy" aria-hidden="true"></span></button>
         </div>
         <p class="copy-message" role="status"></p>
       </div>

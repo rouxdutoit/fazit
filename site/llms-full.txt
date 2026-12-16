@@ -4,6 +4,8 @@
 
 https://fazit.dev/
 
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
+
 Free and open source
 
 See what your organisation relies on, what blocks a move to open source and what it would cost. One report, written on your computer.
@@ -156,6 +158,8 @@ Get started View sample report
 
 https://fazit.dev/start/
 
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
+
 Run the demo on your own computer. It needs no Microsoft account, and after setup it runs without a network connection.
 
 Run in a terminal
@@ -207,6 +211,8 @@ Browse the results for a fictional town with simulated measurements.
 ## The functions openDesk and Nextcloud cover
 
 https://fazit.dev/coverage/
+
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
 
 The table shows which Microsoft 365 functions the two suites cover. Use the report to check which functions your organisation needs.
 
@@ -269,6 +275,8 @@ The openDesk and Nextcloud profiles describe functions covered by projects such 
 ## Security and privacy
 
 https://fazit.dev/security/
+
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
 
 The current version of Fazit runs on your computer and contains no network code. A read-only sign-in to Microsoft is planned.
 
@@ -362,6 +370,8 @@ Do not disclose the vulnerability publicly. Use fictional examples, not real sca
 
 https://fazit.dev/roadmap/
 
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
+
 ### Project status
 
 You can run Fazit from source and build reports from the bundled samples with your own answers and costs.
@@ -387,6 +397,8 @@ French and Italian are planned with the Swiss pilot. The translation guide shows
 ## Enough open source exists. Fazit helps you reach it.
 
 https://fazit.dev/about/
+
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
 
 I’m Ruan “Roux” du Toit. I build Fazit in Feldkirchen, near Munich. I started in November 2026, four days after reading Jordan Krueger’s post. I want what I build to be for all of us. That is why Fazit is copyleft: anyone may use it, change it and share it, and it stays open.
 
@@ -468,6 +480,8 @@ Read the mappings and their sources
 
 https://fazit.dev/pilots/
 
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
+
 Fazit is offering three free assessments for organisations with 200 to 2,000 staff, one each in Germany, Austria and Switzerland.
 
 Expressions of interest are open until 28 February 2027 or until all three places are filled.
@@ -498,11 +512,13 @@ If you want us to name your organisation publicly, you can agree to it separatel
 
 ### Express interest
 
-To express interest, email hello@rouxdutoit.com with your country and approximate staff count.
+Pilot registration is closed.
 
 ## Plan the next steps from the findings
 
 https://fazit.dev/integrators/
+
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The documentation remains available as an archive.
 
 Use the findings to identify which exports and answers to request from your client. The report groups open points by the evidence needed and names the responsible role for each. That lets you request each item once even if it affects several areas.
 
@@ -518,13 +534,15 @@ Compare openDesk and Nextcloud
 
 ### Firms can request a directory entry
 
-After the first assessments, firms that have run at least one real assessment with Fazit can request a free entry in the alphabetical directory. Email the maintainer with your firm’s name, public website and consent to be listed.
+The directory no longer accepts new listings.
 
 Do not send us client names, scan files or reports. They stay with the client.
 
 ## Was beim Umstieg von Microsoft 365 nötig ist
 
 https://fazit.dev/de/
+
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
 
 Kostenlos und quelloffen
 
@@ -678,6 +696,8 @@ Jetzt starten Beispielbericht ansehen
 
 https://fazit.dev/de/start/
 
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
+
 Führen Sie das Beispiel auf Ihrem eigenen Rechner aus. Sie brauchen kein Microsoft-Konto, und nach der Einrichtung läuft es ohne Netzwerkverbindung.
 
 Im Terminal ausführen
@@ -729,6 +749,8 @@ Der Bericht zeigt die Ergebnisse für eine fiktive Stadtverwaltung mit simuliert
 ## Diese Funktionen decken openDesk und Nextcloud ab
 
 https://fazit.dev/de/coverage/
+
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
 
 Die Tabelle vergleicht die beiden Suiten mit Microsoft 365. Bei der Bestandsaufnahme klären Sie, welche Funktionen Ihre Organisation benötigt.
 
@@ -791,6 +813,8 @@ Die Profile für openDesk und Nextcloud zeigen, welche Funktionen Projekte wie C
 ## Sicherheit und Datenschutz
 
 https://fazit.dev/de/security/
+
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
 
 Die aktuelle Version von Fazit läuft auf Ihrem Rechner und enthält keinen Code für Netzwerkzugriffe. Geplant ist eine Anmeldung bei Microsoft mit reinem Lesezugriff.
 
@@ -884,6 +908,8 @@ Behandeln Sie die Meldung vertraulich und verwenden Sie fiktive Beispiele anstel
 
 https://fazit.dev/de/roadmap/
 
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
+
 ### Projektstand
 
 Sie können Fazit aus dem Quellcode starten und Berichte aus den Beispieldaten mit eigenen Antworten und Kosten erstellen.
@@ -909,6 +935,8 @@ Französisch und Italienisch sind mit dem Schweizer Pilotprojekt geplant. Die Ü
 ## Open-Source-Software gibt es genug. Fazit zeigt, was der Umstieg erfordert.
 
 https://fazit.dev/de/about/
+
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
 
 Ich bin Ruan „Roux“ du Toit und entwickle Fazit in Feldkirchen bei München. Angefangen habe ich im November 2026, vier Tage nachdem ich den Beitrag von Jordan Krueger gelesen hatte. Was ich baue, soll uns allen gehören. Deshalb steht Fazit unter einer Copyleft-Lizenz: Alle dürfen es nutzen, ändern und weitergeben, und es bleibt offen.
 
@@ -990,6 +1018,8 @@ Zuordnungen und Quellen ansehen
 
 https://fazit.dev/de/pilots/
 
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
+
 Fazit bietet drei kostenlose Pilotprüfungen an, je eine in Deutschland, Österreich und der Schweiz. Das Angebot richtet sich an Organisationen mit 200 bis 2.000 Beschäftigten.
 
 Sie können Ihr Interesse bis zum 28. Februar 2027 bekunden. Die Frist endet früher, wenn alle Plätze vergeben sind.
@@ -1020,11 +1050,13 @@ Möchten Sie, dass wir Ihre Organisation öffentlich nennen, genügt später ein
 
 ### Interesse bekunden
 
-Wenn Sie Interesse haben, schreiben Sie an hello@rouxdutoit.com. Geben Sie bitte das Land und die ungefähre Zahl der Beschäftigten an.
+Die Pilotanmeldung ist geschlossen.
 
 ## Mit den Befunden die nächsten Schritte planen
 
 https://fazit.dev/de/integrators/
+
+Fazit wurde eingestellt. Neue Bestandsaufnahmen, Pilotprojekte und Verzeichniseinträge sind nicht mehr möglich. Die Dokumentation bleibt als Archiv verfügbar.
 
 Nutzen Sie die Befunde, um mit Ihren Kunden zu klären, welche Exporte und Antworten noch fehlen. Der Bericht bündelt offene Punkte nach den noch benötigten Nachweisen und nennt die jeweils zuständige Rolle. So genügt eine Anfrage, auch wenn mehrere Bereiche betroffen sind.
 
@@ -1040,6 +1072,6 @@ Funktionsumfang von openDesk und Nextcloud vergleichen
 
 ### Wie Unternehmen in das Verzeichnis aufgenommen werden
 
-Nach den ersten Bestandsaufnahmen können Sie einen kostenlosen Eintrag im alphabetischen Verzeichnis beantragen, wenn Sie Fazit mindestens einmal mit realen Daten eingesetzt haben und den Namen und die öffentliche Website Ihres Unternehmens sowie Ihre Zustimmung an hello@rouxdutoit.com senden.
+Das Verzeichnis nimmt keine neuen Einträge mehr auf.
 
 Senden Sie uns keine Kundennamen, Erhebungsdateien oder Berichte. Sie bleiben bei der jeweiligen Organisation.

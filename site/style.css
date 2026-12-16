@@ -1712,3 +1712,7 @@ main :where(.sec-body, .home-beat-copy) > a.more {
     transition: none !important;
   }
 }
+
+/* Discontinued project: preserve the archive without live onboarding. */
+.sunset-notice { margin: 1.25rem auto; padding: 1rem; max-width: 62rem; width: calc(100% - 2rem); box-sizing: border-box; border: 1px solid currentColor; border-radius: .375rem; }
+[data-sunset-action], button[data-copy]:disabled { opacity: .65; cursor: not-allowed; }
