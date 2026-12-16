@@ -2,9 +2,9 @@
 
 > Fazit is a free, open source, read-only command-line tool licensed under AGPL-3.0-or-later. It runs locally to help organisations of roughly 200 to 2,000 seats in Germany, Austria and Switzerland assess a move from Microsoft 365. Sample data is available today. Local import of Microsoft 365 admin-centre exports comes next. Reports are available in German and English for openDesk, Nextcloud and a product-neutral open source setup. Fazit does not carry out migrations, give an overall readiness score or recommend a supplier.
 
-## Try and compare
+Fazit has been discontinued. New assessments, pilots, and directory listings are no longer available. The website and source remain available as an archive.
 
-- [Start](https://fazit.dev/start/): Run the demo from source on your own computer without a Microsoft account.
+## Archived examples
 - [Sample report (EN)](https://fazit.dev/demo/en/): An English example with simulated findings and a five-year cost comparison based on sample inputs.
 - [Sample report (DE)](https://fazit.dev/demo/de/): The German version of the example report with the same simulated findings and costs.
 - [Coverage comparison](https://fazit.dev/coverage/): See which Microsoft 365 functions openDesk and Nextcloud cover and where there are limits.
