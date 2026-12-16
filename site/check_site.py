@@ -1093,7 +1093,9 @@ def check_pages(pages: dict[Path, Page]) -> tuple[list[str], dict[str, dict[str,
             if not demo:
                 if 'class="sunset-notice"' not in page.source:
                     page.errors.append("Expected a visible project closure notice.")
-                if re.search(r'<a class="btn[^"]*" href="(?:/(?:de/)?start/|#contact)"', page.source):
+                if re.search(
+                    r'<a class="btn[^"]*" href="(?:/(?:de/)?start/|#contact)"', page.source
+                ):
                     page.errors.append("Found active onboarding on a discontinued site.")
                 if re.search(r'<button[^>]*\bdata-copy\b(?![^>]*\bdisabled\b)[^>]*>', page.source):
                     page.errors.append("Found an active copy command on a discontinued site.")
